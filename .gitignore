@@ -1,0 +1,9 @@
+# Build output
+*.hex
+*.obj
+*.cof
+*.bin
+
+# Third-party files: tn4313def.inc comes with avra, data sheets from the manufacturer
+*.inc
+*.pdf
