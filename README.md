@@ -103,6 +103,13 @@ two minutes after power-up, or longer with poor reception.
 | `lcd.asm` | Driver for the character LCD |
 | `Makefile` | Build, flash and fuse targets |
 
+## Credits
+
+Thanks to andreas-s and the
+[AVR tutorial on mikrocontroller.net](https://www.mikrocontroller.net/articles/AVR-Tutorial:_LCD).
+Earlier versions of this clock used the LCD routines from that tutorial. They have
+since been replaced by a new driver, `lcd.asm`.
+
 ## License
 
 MIT License, Copyright (c) 2026 Dr. Lutz Bellmann, see [LICENSE](LICENSE).
